@@ -15,4 +15,4 @@ After you have enable the module, set the secret key in the module config page. 
 ![](https://photos-6.dropbox.com/t/2/AACP-5RPkVb3Ox3WzONXerP8OtaGAottnFo_uVLB22zzCQ/12/60824696/png/32x32/3/1450026000/0/2/key.png/EOnZiy8Yk5MCIAcoBw/bIH2jkWwQNMPOu2b8rd1RSwa1FXutMVRYFfCFb-69ZE?size_mode=3&size=1024x768)
 
 Hash is calcuted using Base64 encode within HMAC SHA-1 in this way
-`base64_encode(hash_hmac('sha1', '1442313852' . 'staff.docebo' . 'staff.docebo@dfdfd.df', 'testdocebo123', true));`
+`base64_encode(hash_hmac('sha1', 'unix_timestamp' . 'username' . 'email@adress.com', 'secretkey', true));`
